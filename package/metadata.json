@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Id": "io.github.w-geissinger.adrift",
+        "Name": "Adrift",
+        "Description": "Slowly drifting procedural stars and nebulae, continuous across monitors",
+        "Icon": "preferences-desktop-wallpaper",
+        "Authors": [
+            {
+                "Name": "w-geissinger"
+            }
+        ],
+        "License": "MIT",
+        "Version": "0.1.0",
+        "Website": "https://github.com/w-geissinger/adrift",
+        "BugReportUrl": "https://github.com/w-geissinger/adrift/issues"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

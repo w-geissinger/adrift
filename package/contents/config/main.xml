@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <!-- Defaults here must match the defaults object in contents/ui/config.qml. They are the
+       look chosen on 2026-11-18. The multipliers are relative to base values in main.qml
+       (1.0 = the look chosen on 2026-11-17). -->
+  <group name="General">
+    <!-- Motion -->
+    <entry name="Speed" type="Double"><label>Drift speed multiplier</label><default>1.0</default></entry>
+    <entry name="TurnMinutes" type="Int"><label>Minutes between heading changes (10 or more)</label><default>30</default></entry>
+    <entry name="TurnDegrees" type="Int"><label>Largest turn per heading change, in degrees</label><default>57</default></entry>
+    <entry name="MorphSpeed" type="Double"><label>How fast nebula shapes change</label><default>1.0</default></entry>
+
+    <!-- Nebula -->
+    <entry name="NebulaBrightness" type="Double"><label>Nebula brightness multiplier</label><default>1.0</default></entry>
+    <entry name="NebulaAmount" type="Double"><label>How much of the sky the clouds cover</label><default>1.0</default></entry>
+    <entry name="NebulaWispiness" type="Double"><label>How swirled and wispy the clouds are</label><default>1.0</default></entry>
+    <entry name="NebulaStarDensity" type="Double"><label>Density of the young stars inside thicker clouds (0 = none)</label><default>2.45</default></entry>
+
+    <!-- Stars -->
+    <entry name="StarBrightness" type="Double"><label>Star brightness multiplier</label><default>1.0</default></entry>
+    <entry name="StarDensity" type="Double"><label>Star density multiplier</label><default>0.7</default></entry>
+    <entry name="StarSize" type="Double"><label>Star size multiplier</label><default>1.0</default></entry>
+    <entry name="Twinkle" type="Double"><label>Twinkle depth (0 = steady, 1 = fades fully)</label><default>3.0</default></entry>
+    <entry name="TwinkleSpeed" type="Double"><label>Twinkle speed (1 = one cycle every 5-30 s)</label><default>6.9</default></entry>
+    <entry name="TwinkleFrequency" type="Double"><label>Share of twinkle cycles that actually twinkle (1 = every cycle)</label><default>0.01</default></entry>
+
+    <!-- Colours -->
+    <entry name="Background" type="String"><label>Background colour, #rrggbb</label><default>#000000</default></entry>
+    <entry name="PaletteMode" type="String"><label>single (one palette), rotate (take turns) or mix (regions across the sky)</label><default>mix</default></entry>
+    <entry name="Palette" type="String"><label>The palette shown in single mode</label><default>Orion</default></entry>
+    <entry name="CustomPalettes" type="String"><label>User palettes, JSON: [{"name": ..., "colors": [5 x "#rrggbb": shadow, main, secondary, accent, cores]}]</label><default>[]</default></entry>
+    <entry name="ActivePalettes" type="String"><label>Palettes used when taking turns or mixing, JSON array of names; empty means all built-ins</label><default></default></entry>
+    <entry name="PaletteHours" type="Double"><label>Hours each palette is shown when taking turns</label><default>5.0</default></entry>
+    <entry name="FadeHours" type="Double"><label>Hours spent fading into the next palette</label><default>2.0</default></entry>
+    <entry name="MixScale" type="Double"><label>Size of the palette regions when mixing</label><default>1.2</default></entry>
+
+    <!-- Nebula details -->
+    <entry name="DustLanes" type="Double"><label>Dark dust lanes winding through the clouds (0 = none)</label><default>1.0</default></entry>
+    <entry name="GlowPockets" type="Double"><label>Patches of cloud that slowly brighten and dim (0 = none)</label><default>1.0</default></entry>
+
+    <!-- Deep sky -->
+    <entry name="Galaxies" type="Double"><label>How many galaxies (0 = none)</label><default>1.0</default></entry>
+    <entry name="GalaxySize" type="Double"><label>Galaxy size multiplier</label><default>1.0</default></entry>
+    <entry name="GalaxyBrightness" type="Double"><label>Galaxy brightness multiplier</label><default>1.0</default></entry>
+    <entry name="GalaxyTypes" type="Int"><label>Galaxy kinds shown, as bits: 1 spiral, 2 elliptical, 4 lenticular</label><default>7</default></entry>
+    <entry name="GalaxyArms" type="Double"><label>Spiral arm fullness multiplier (each galaxy varies around it)</label><default>1.0</default></entry>
+    <entry name="GalaxyColours" type="String"><label>natural, random (a random palette per galaxy) or a palette name</label><default>natural</default></entry>
+    <entry name="StarClusters" type="Double"><label>How many star clusters (0 = none)</label><default>1.0</default></entry>
+    <entry name="ClusterSize" type="Double"><label>Star cluster size multiplier</label><default>1.0</default></entry>
+    <entry name="BlackHoles" type="Double"><label>How many black holes (0 = none)</label><default>0.5</default></entry>
+    <entry name="BlackHoleSize" type="Double"><label>Black hole size multiplier</label><default>1.0</default></entry>
+    <entry name="BlackHoleColours" type="String"><label>Accretion disc colours: natural, random or a palette name</label><default>natural</default></entry>
+
+    <!-- Events -->
+    <entry name="Comets" type="Double"><label>Comets per hour (0 = none)</label><default>0.5</default></entry>
+    <entry name="CometMinutes" type="Double"><label>Minutes a comet takes to cross the desktop</label><default>25</default></entry>
+    <entry name="CometSize" type="Double"><label>Comet size multiplier</label><default>1.0</default></entry>
+    <entry name="CometBrightness" type="Double"><label>Comet brightness multiplier</label><default>1.0</default></entry>
+    <entry name="CometColours" type="String"><label>natural, random (a random palette per comet) or a palette name</label><default>natural</default></entry>
+    <entry name="Novas" type="Double"><label>Novas per day (0 = none)</label><default>4</default></entry>
+    <entry name="NovaBrightness" type="Double"><label>Nova brightness multiplier</label><default>1.0</default></entry>
+
+    <!-- Pausing and performance -->
+    <entry name="PauseFullscreen" type="Bool"><label>Pause a monitor covered by a fullscreen app</label><default>true</default></entry>
+    <entry name="PauseMaximized" type="Bool"><label>Pause a monitor covered by a maximized window</label><default>true</default></entry>
+    <entry name="PauseCovered" type="Bool"><label>Pause a monitor fully covered by snapped or tiled windows</label><default>true</default></entry>
+    <entry name="Fps" type="Int"><label>Redraws per second</label><default>5</default></entry>
+  </group>
+</kcfg>
