@@ -4,6 +4,10 @@ A KDE Plasma 6 wallpaper of procedural stars and nebulae that drift very slowly 
 wandering directions. Nothing is a fixed image or video, so it suits OLED screens, and
 all monitors show one continuous sky: a cloud on one screen's edge carries on to the next.
 
+![Adrift on a 3440×1440 monitor, sped up about 65 times: clouds reshape and drift while a comet crosses](docs/media/adrift-preview.webp)
+
+*About 13 minutes of sky, sped up roughly 65×. At normal speed the motion is barely noticeable.*
+
 ## Requirements
 
 - KDE Plasma 6.4 or newer (developed on Plasma 6.8 with Qt 6.11, on Wayland)
@@ -70,6 +74,24 @@ The base values they scale are at the top of `package/contents/ui/main.qml`.
 
 If you edit the file by hand, use the same values on every monitor's entry, then restart
 plasmashell.
+
+## Gallery
+
+One sky across three monitors (two portrait, one ultrawide):
+
+![The same sky continuing across a portrait, an ultrawide and another portrait monitor](docs/media/three-monitors.jpg)
+
+The built-in palettes, or all of them mixed across the sky:
+
+![The same scene in each of the eight built-in palettes and in mix mode](docs/media/palettes.jpg)
+
+Close up: a small black hole bending the light behind it, a star cluster, and a comet:
+
+<p>
+<img src="docs/media/closeup-black-hole.png" alt="A small black hole with a thin lensed ring and an accretion disc" height="260">
+<img src="docs/media/closeup-star-cluster.png" alt="A loose star cluster over faint nebula" height="260">
+<img src="docs/media/closeup-comet.png" alt="A comet with a long violet tail" height="260">
+</p>
 
 ## How it works
 

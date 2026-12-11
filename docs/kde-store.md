@@ -41,6 +41,18 @@ Settings are shared: change them on one monitor and every monitor follows.
 
 Requires Plasma 6.4 or newer. Source, issues and manual install: https://github.com/w-geissinger/adrift
 
+## Media
+
+Gallery images, in this order (all in `docs/media/`; `dist/media/` after a capture):
+1. `hero.jpg`: the ultrawide view with a comet, black hole and cluster
+2. `three-monitors.jpg`: one sky across three monitors
+3. `palettes.jpg`: the eight built-in palettes and mix mode
+4. `closeup-black-hole.png`, `closeup-star-cluster.png`, `closeup-comet.png`
+
+Video: `dist/media/adrift-timelapse.mp4` (ultrawide) or `adrift-three-monitors.mp4`. If the store
+form only takes a video link, upload one to YouTube (or similar) first. Say in its
+title or description that it is sped up about 65×.
+
 ## Changelog: 0.1.0
 
 First release.
