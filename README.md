@@ -4,7 +4,7 @@ A KDE Plasma 6 wallpaper of procedural stars and nebulae that drift very slowly 
 wandering directions. Nothing is a fixed image or video, so it suits OLED screens, and
 all monitors show one continuous sky: a cloud on one screen's edge carries on to the next.
 
-![Adrift on a 3440×1440 monitor, sped up about 65 times: clouds reshape and drift while a comet crosses](docs/media/adrift-preview.webp)
+![Adrift on a 3440×1440 monitor, sped up about 65 times: clouds reshape and drift while a comet crosses](docs/media/adrift-sky.webp)
 
 *About 13 minutes of sky, sped up roughly 65×. At normal speed the motion is barely noticeable.*
 
